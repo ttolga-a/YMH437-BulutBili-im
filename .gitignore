@@ -15,6 +15,7 @@ storage/
 # AWS / EB local artifacts
 .elasticbeanstalk/
 dist/
+sunum-gorselleri/
 *.pem
 *.ppk
 
